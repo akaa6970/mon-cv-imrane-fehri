@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mon CV — Imrane Fehri</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --accent:#2b7cff;
+      --muted:#6b7280;
+      --glass: rgba(255,255,255,0.6);
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg),#eef2f7);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+    }
+
+    .wrap{
+      max-width:1000px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns:320px 1fr;
+      gap:24px;
+    }
+
+    /* left column - profile card */
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.8), var(--card));
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow: 0 8px 30px rgba(16,24,40,0.08);
+    }
+
+    .photo{
+      width:120px;
+      height:120px;
+      border-radius:999px;
+      overflow:hidden;
+      margin:0 auto;
+      border:4px solid var(--glass);
+      display:block;
+      background:#ddd;
+    }
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;}
+
+    .name{
+      text-align:center;
+      margin-top:12px;
+    }
+    .name h1{margin:0;font-size:20px;}
+    .name p{margin:4px 0 0;color:var(--muted);font-size:14px}
+
+    .contact{
+      margin-top:18px;
+      display:grid;
+      gap:8px;
+    }
+    .contact a{
+      color:var(--muted); text-decoration:none; font-size:14px;
+      display:flex; gap:8px; align-items:center;
+    }
+
+    .skills{
+      margin-top:18px;
+    }
+    .skill{
+      display:flex; justify-content:space-between; gap:10px; margin-bottom:8px; align-items:center;
+    }
+    .bar{
+      height:8px;
+      background:#e6eefc;
+      border-radius:99px;
+      flex:1;
+      overflow:hidden;
+      margin-left:12px;
+    }
+    .bar > i{display:block;height:100%; background:var(--accent); width:70%;}
+
+    /* right column - main */
+    .main{
+      padding:20px;
+      background:transparent;
+    }
+    .section{
+      background:var(--card);
+      border-radius:12px;
+      padding:16px;
+      margin-bottom:16px;
+      box-shadow: 0 6px 18px rgba(16,24,40,0.04);
+    }
+    .section h2{margin:0 0 12px; font-size:16px; color:#0f1724}
+    .job{
+      margin-bottom:12px;
+    }
+    .job h3{margin:0;font-size:15px}
+    .job .meta{color:var(--muted); font-size:13px;margin-bottom:6px}
+    .job p{margin:6px 0 0; color:#374151; font-size:14px}
+
+    .portfolio-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+      gap:12px;
+      margin-top:8px;
+    }
+    .portfolio-item{
+      height:100px;
+      border-radius:10px;
+      overflow:hidden;
+      background:#f3f4f6;
+      display:flex;align-items:center;justify-content:center;color:var(--muted);
+      text-align:center;font-size:13px;padding:8px;
+    }
+
+    /* responsive */
+    @media (max-width:880px){
+      .wrap{grid-template-columns:1fr; padding:0 6px;}
+      .card{order:2}
+      .main{order:1}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+
+    <aside class="card" aria-label="Carte de profil">
+
+      <a class="photo" href="#" title="Photo de profil (cliquer pour remplacer)">
+        <img src="photo de profil.jpg" alt="Photo de Prénom Nom">
+      </a>
+
+      <div class="name">
+
+        <h1>Imrane FEHRI</h1>
+        <p>élève de STI2D / Spé SIN</p>
+      </div>
+
+      <div class="contact" aria-label="informations de contact">
+
+        <a href="mailto:fehriimrane@gmail.com6">✉️ fehriimrane@gmail.com</a>
+        <a href="tel:+33768656612">📞 +33 7 68 65 66 12</a>
+        <a href="https://www.linkedin.com/in/imrane-fehri-702052329" target="_blank" rel="noopener">🔗 LinkedIn / profil</a>
+      </div>
+
+      <div class="skills">
+        <h3 style="margin:12px 0 8px;">Compétences</h3>
+
+
+        <div class="skill">
+          <span>HTML/ web design</span>
+          <div class="bar"><i style="width:30%"></i></div>
+        </div>
+
+        <div class="skill">
+          <span>solid work</span>
+          <div class="bar"><i style="width:78%"></i></div>
+        </div>
+
+      </div>
+    </aside>
+
+    
+    <main class="main">
+
+     
+      <section class="section" id="about">
+        <h2>À propos</h2>
+        <p>
+
+          élève de sti2d passioné par l'inforamtique qui souhaite faire bts ciel après mon bac
+      </section>
+
+    
+      <section class="section" id="experience">
+        <h2>Expérience</h2>
+
+        <article class="job">
+          <h3>étudient au colège lucie aubrac</h3>
+          <div class="meta">sept. 2019 — juin. 2023 givors</div>
+          <p>
+ 
+            collégien, membre du groupe d'aide du cdi et embassadeur contre le harcèlement
+          </p>
+        </article>
+
+        <article class="job">
+          <h3>lycéen — LPO aragon picasso</h3>
+          <div class="meta">sept. 2023 — présent</div>
+          <p>second général suivie par une première et terminal sti2d</p>
+        </article>
+		
+		<article class="job">
+			<h3> stagière au CRAL </h3>
+			<div class="meta"> 5 dec — 9 dec 2022</div>
+			<p>participation a un stage de Troisième à l'observatoire de lyon</p>
+		</article>
+		
+		<article class="job">
+			<h3> stagière chez total energie filière additif </h3>
+			<div class="meta"> 17 juin — 28 juin 2024 </div>
+			<p> stage de deux semaine chez la filière additif de total a givors </p>
+		</article>
+		
+      </section>
+
+     
+      <section class="section" id="education">
+        <h2>Formation</h2>
+        <div class="job">
+          <h3>bac sti2d</h3>
+          <div class="meta">2024 — présent</div>
+          <p>Option SIN</p>
+        </div>
+      </section>
+
+
+      <section class="section" id="portfolio">
+        <h2>liens</h2>
+        <div class="portfolio-grid">
+        
+          <div class="portfolio-item">
+           <a href="https://collegelucieaubrac.blogs.laclasse.com"> 
+           lucie aubrac </a>
+          </div>
+          <div class="portfolio-item">
+		  <a href="https://aragon-picasso.ent.auvergnerhonealpes.fr"> LPO aragon picasso </a>
+          </div>
+		  <div class="portfolio-item">
+           <a href="https://additives-fuels.totalenergies.com/fr/notre-identite/notre-site-de-givors"> 
+           total givors </a>
+          </div>
+		   <div class="portfolio-item">
+           <a href="https://observatoire.univ-lyon1.fr/recherche/centre-de-recherche-astrophysique-de-lyon"> 
+           site du CRAL </a>
+          </div>
+
+          </div>
+        </div>
+      </section>
+
+    
+      <section class="section" id="contact">
+        <h2>Contact</h2>
+        <p>pour me contacter allez à <strong>fehriimrane@gmail.com</strong> ou via <a href="https://www.linkedin.com/in/imrane-fehri-702052329" target="_blank" rel="noopener">LinkedIn</a>
+
+
+
+  <!-- FIN -->
+</body>
+</html>
